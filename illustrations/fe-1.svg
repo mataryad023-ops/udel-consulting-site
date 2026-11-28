@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" fill="none"><defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="rgba(244,240,230,0.20)" stroke-width="1"/></pattern></defs><rect width="900" height="600" fill="url(#g)" opacity="0.5"/>
+<rect x="120" y="90" width="660" height="420" rx="10" stroke="#F4F0E6" stroke-width="2.5"/>
+<line x1="120" y1="150" x2="780" y2="150" stroke="#F4F0E6" stroke-width="2.5"/>
+<circle cx="152" cy="120" r="6" fill="#F4F0E6"/><circle cx="176" cy="120" r="6" fill="#F4F0E6"/><circle cx="200" cy="120" r="6" fill="#D7C27A"/>
+<g stroke="#F4F0E6" stroke-width="2.5">
+<line x1="170" y1="330" x2="300" y2="330"/><line x1="170" y1="360" x2="260" y2="360"/><line x1="170" y1="390" x2="285" y2="390"/>
+</g>
+<g stroke="#F4F0E6" stroke-width="3">
+<line x1="470" y1="430" x2="470" y2="370"/><line x1="530" y1="430" x2="530" y2="330"/><line x1="590" y1="430" x2="590" y2="290"/>
+</g>
+<line x1="640" y1="430" x2="640" y2="230" stroke="#D7C27A" stroke-width="4"/>
+<line x1="150" y1="440" x2="750" y2="440" stroke="#F4F0E6" stroke-width="2.5"/>
+<circle cx="690" cy="230" r="34" stroke="#D7C27A" stroke-width="3"/>
+<path d="M676 230l10 11 20-24" stroke="#D7C27A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
