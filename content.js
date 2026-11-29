@@ -93,7 +93,7 @@ window.SITE_CONTENT = {
     title: 'La digitalisation et l\'IA comme leviers',
     items: [
       { tag: 'PRODUCTION COMPTABLE', name: 'Cabinet OS', desc: "Plateforme de production comptable et de pilotage : saisie, déclarations et tableaux de bord au même endroit.", url: 'cabinet-os.html' },
-      { tag: 'SANTÉ', name: 'Clinique OS', desc: "Gestion des dossiers patients et de la caisse, pensée pour les structures de santé.", url: '' },
+      { tag: 'SANTÉ', name: 'Clinique OS', desc: "Gestion des dossiers patients et de la caisse, pensée pour les structures de santé.", url: 'clinique-os.html' },
       { tag: 'AUTOMATISATION', name: 'Agents IA', desc: "Des agents qui exécutent le répétitif métier et libèrent vos équipes du manuel.", url: '' }
     ]
   },
