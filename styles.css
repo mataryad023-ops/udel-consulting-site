@@ -929,3 +929,10 @@ body.static .footer-name .chi { transform: none; }
 
 @media (max-width: 960px) { .pub-grid, .dig-grid, .logo-wall { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .pub-grid, .dig-grid, .logo-wall { grid-template-columns: 1fr; } }
+
+/* ── Titres des axes d'intervention : plus grands et lisibles ── */
+.bento-grid .card figcaption { font-family: var(--geo); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; padding: 0 2px 4px; }
+.bento-grid .card figcaption { font-size: clamp(21px, 2vw, 32px); }
+.bento-grid .card figcaption .mono { font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; margin-top: 8px; }
+.bento-grid .b-big figcaption { font-size: clamp(24px, 2.5vw, 40px); }
+@media (max-width: 900px) { .bento-grid .card figcaption { font-size: clamp(19px,3.4vw,26px);} .bento-grid .b-big figcaption { font-size: clamp(21px,4vw,30px);} }
