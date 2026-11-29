@@ -69,7 +69,7 @@ window.SITE_CONTENT = {
     introB: 'méthode,',
     introC: 'en 4 temps.',
     cta: 'Échanger →',
-    image: 'images/process.jpg?v=2',
+    image: 'images/process.jpg?v=3',
     items: [
       { name: 'Diagnostic', meta: 'AUDIT · 01', desc: 'Nous cartographions votre organisation, vos obligations et vos priorités.' },
       { name: 'Structuration', meta: 'ORGANISATION · 02', desc: 'Nous posons les procédures, les outils et les bases comptables et fiscales.' },
