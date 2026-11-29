@@ -1,30 +1,32 @@
 /* ═══════════════════════════════════════════════════════════
-   UDEL CONSULTING — content.js (template « Site Immersif »)
+   UDEL CONSULTING — content.js
+   Positionnement : structure d'accompagnement des TPE, PME
+   et organisations. 4 axes d'intervention. Charte UDEL.
    ═══════════════════════════════════════════════════════════ */
 
 window.SITE_CONTENT = {
 
   brand: {
     name: 'UDEL CONSULTING',
-    title: 'UDEL CONSULTING — Conseil digital & intégration de solutions IA, Dakar',
-    description: "UDEL CONSULTING accompagne les TPE et PME sénégalaises : comptabilité SYSCOHADA, fiscalité, social, et intégration de solutions IA (Cabinet OS, Clinique OS, agents IA).",
-    kicker: 'UDEL CONSULTING — CONSEIL DIGITAL & IA, DAKAR',
-    copyright: '© 2026 — DAKAR, SÉNÉGAL',
+    title: "UDEL CONSULTING : structure d'accompagnement des TPE, PME et organisations, Dakar",
+    description: "UDEL CONSULTING accompagne les TPE, PME et organisations : structuration et gestion financière, conformité fiscale et sociale, digitalisation et IA, renforcement des capacités.",
+    kicker: "UDEL CONSULTING · STRUCTURE D'ACCOMPAGNEMENT · DAKAR",
+    copyright: '© 2026 · DAKAR, SÉNÉGAL',
     signature: "L'UNIVERS DES ENTREPRISES LEADER",
     socials: [
       { label: 'WHATSAPP ↗', url: 'https://wa.me/221771662113' },
-      { label: 'LINKEDIN ↗', url: 'https://www.linkedin.com/' }
+      { label: 'LINKEDIN ↗', url: 'https://www.linkedin.com/company/udel-consulting/' }
     ]
   },
 
-  nav: { proof: 'SOLUTIONS', universes: 'MÉTHODE', cta: 'ÉCHANGER' },
+  nav: { proof: 'AXES', universes: 'MÉTHODE', cta: 'ÉCHANGER' },
 
   hook: {
-    line1: "L'IA qui gère,",
-    line2a: 'vous qui',
-    line2b: 'décidez.',
+    line1: 'Structurer, sécuriser,',
+    line2a: 'faire grandir',
+    line2b: 'votre organisation.',
     image: 'images/hero.jpg',
-    imageAlt: "Dirigeante et son équipe autour d'un tableau de bord, Dakar",
+    imageAlt: "Une équipe au travail dans un bureau, Dakar",
     floaters: [
       'images/fl-01.jpg', 'images/fl-02.jpg', 'images/fl-03.jpg', 'images/fl-04.jpg',
       'images/fl-05.jpg', 'images/fl-06.jpg', 'images/fl-07.jpg', 'images/fl-08.jpg',
@@ -32,66 +34,100 @@ window.SITE_CONTENT = {
     ]
   },
 
-  positioning: 'Conseil digital et IA — Dakar, Sénégal.',
+  positioning: 'Structuration · Conformité · Digitalisation · Compétences.',
 
   manifesto: {
-    text: "UDEL CONSULTING structure, digitalise et automatise la gestion des TPE et PME. Là où le logiciel s'arrête, nos [[agents IA]] prennent le relais."
+    text: "UDEL CONSULTING est une structure d'accompagnement. Nous aidons les TPE, PME et organisations à structurer leur gestion, à tenir leurs obligations fiscales et sociales, à digitaliser leurs processus et à renforcer les compétences de leurs équipes. [[Une approche pragmatique]] : des solutions concrètes, mesurées à votre taille."
   },
 
   proof: {
     layout: 'bento',
-    kicker: 'NOS SOLUTIONS',
-    title: 'Des outils qui travaillent pour vous',
-    sub: 'Deux plateformes métier et des agents IA, déployés et pilotés avec vous.',
-    meta: "QUATRE BRIQUES — DAKAR → AFRIQUE DE L'OUEST",
+    kicker: "NOS AXES D'INTERVENTION",
+    title: 'Quatre domaines au service de votre performance',
+    sub: 'Des interventions concrètes, adaptées à votre taille et à vos priorités.',
+    meta: "QUATRE AXES · DAKAR → AFRIQUE DE L'OUEST",
     features: [
-      { size: 'big',  illu: 'illustrations/fe-1.svg', title: 'Cabinet OS', meta: 'COMPTABILITÉ — FISCAL — SOCIAL' },
-      { size: 'tall', illu: 'illustrations/fe-2.svg', title: 'Clinique OS', meta: 'SANTÉ — DOSSIERS & CAISSE' },
-      { size: 'tall', illu: 'illustrations/fe-3.svg', title: 'Agents IA', meta: 'AUTOMATISATION — MÉTIER' },
-      { size: 'big',  illu: 'illustrations/fe-4.svg', title: 'Conseil & conformité', meta: 'SYSCOHADA — OHADA — CGI' }
+      { size: 'big',  illu: 'illustrations/fe-1.svg', title: 'Structuration et gestion financière', meta: 'ORGANISATION · PILOTAGE · REPORTING' },
+      { size: 'tall', illu: 'illustrations/ax-2.svg', title: 'Conformité fiscale et sociale', meta: 'OBLIGATIONS · DÉCLARATIONS · RÉGULARISATIONS' },
+      { size: 'tall', illu: 'illustrations/fe-3.svg', title: 'Digitalisation et intégration de l\'IA', meta: 'PROCESSUS · AUTOMATISATION · OUTILS' },
+      { size: 'big',  illu: 'illustrations/ax-4.svg', title: 'Renforcement des capacités', meta: 'FORMATIONS · GESTION ET OUTILS · IA' }
     ]
   },
 
   motto: {
     kicker: 'CE QUI GUIDE CHAQUE MISSION',
     words: [
-      { word: 'Structurer', hint: 'Des bases comptables et juridiques solides.' },
-      { word: 'Digitaliser', hint: 'Des outils qui remplacent la feuille de calcul.' },
-      { word: 'Automatiser', hint: 'Des agents IA qui travaillent pendant que vous décidez.' }
+      { word: 'Structurer', hint: 'Des bases de gestion solides.' },
+      { word: 'Conformer', hint: 'Des obligations tenues et à jour.' },
+      { word: 'Digitaliser', hint: 'Des outils qui remplacent le manuel.' },
+      { word: 'Transmettre', hint: 'Des équipes formées et autonomes.' }
     ]
   },
 
   universes: {
-    introA: 'Un',
-    introB: 'projet,',
-    introC: '3 étapes.',
+    introA: 'Notre',
+    introB: 'méthode,',
+    introC: 'en 4 temps.',
     cta: 'Échanger →',
     image: 'images/process.jpg',
     items: [
-      { name: 'Diagnostic', meta: 'AUDIT — 01', desc: 'Nous cartographions vos processus, vos données et vos obligations.' },
-      { name: 'Mise en place', meta: 'DÉPLOIEMENT — 02', desc: 'Nous installons Cabinet OS, Clinique OS ou un agent IA, et formons vos équipes.' },
-      { name: 'Pilotage', meta: 'SUIVI — 03', desc: 'Vous décidez sur des tableaux de bord clairs ; nous restons à vos côtés.' }
+      { name: 'Diagnostic', meta: 'AUDIT · 01', desc: 'Nous cartographions votre organisation, vos obligations et vos priorités.' },
+      { name: 'Structuration', meta: 'ORGANISATION · 02', desc: 'Nous posons les procédures, les outils et les bases comptables et fiscales.' },
+      { name: 'Mise en œuvre', meta: 'DÉPLOIEMENT · 03', desc: 'Nous déployons les solutions, formons vos équipes et automatisons le répétitif.' },
+      { name: 'Suivi', meta: 'PILOTAGE · 04', desc: 'Nous suivons les indicateurs et ajustons avec vous, mois après mois.' }
     ]
   },
 
-  testimonial: {
-    kicker: 'CLINIQUE — DAKAR',
-    figure: '−70',
-    unit: '%',
-    quote: "Avant, on ressaisissait tout à la main. Aujourd'hui le dossier patient et la caisse se remplissent seuls, et je vois mes chiffres en direct.",
-    author: 'DIRECTRICE DE CLINIQUE — DAKAR'
+  publics: {
+    items: [
+      { name: 'TPE', desc: "Très petites entreprises : poser les bases, tenir la conformité, gagner du temps." },
+      { name: 'PME', desc: "Structurer la gestion, piloter par les chiffres et préparer la croissance." },
+      { name: 'Organisations', desc: "Associations, ONG et projets : transparence, reporting et conformité." },
+      { name: 'Professions réglementaires', desc: "Santé, professions libérales : dossiers, obligations et traçabilité." },
+      { name: 'Entrepreneurs', desc: "Créateurs et porteurs de projets : partir sur des fondations saines." },
+      { name: 'Professionnels', desc: "Gestionnaires et collaborateurs : monter en compétences, outils et IA." }
+    ]
+  },
+
+  digital: {
+    title: 'La digitalisation et l\'IA comme leviers',
+    items: [
+      { tag: 'PRODUCTION COMPTABLE', name: 'Cabinet OS', desc: "Plateforme de production comptable et de pilotage : saisie, déclarations et tableaux de bord au même endroit.", url: 'cabinet-os.html' },
+      { tag: 'SANTÉ', name: 'Clinique OS', desc: "Gestion des dossiers patients et de la caisse, pensée pour les structures de santé.", url: '' },
+      { tag: 'AUTOMATISATION', name: 'Agents IA', desc: "Des agents qui exécutent le répétitif métier et libèrent vos équipes du manuel.", url: '' }
+    ]
+  },
+
+  references: {
+    kicker: 'NOS RÉFÉRENCES',
+    figure: '30',
+    unit: '+',
+    text: "Plus de 30 organisations accompagnées dans des secteurs variés : santé, professions réglementaires, cinéma et audiovisuel, commerce, formation professionnelle et start-up.",
+    author: 'UDEL CONSULTING · DAKAR',
+    clients: [
+      { name: 'Sama Chef', sector: 'COMMERCE · AGROALIMENTAIRE', url: 'https://samachef.com' },
+      { name: 'Tangerine Production', sector: 'CINÉMA & AUDIOVISUEL', url: 'https://tangerine-prod.com' },
+      { name: 'Plumes du Monde', sector: 'ÉDUCATION', url: 'https://plumesdumonde.com' },
+      { name: 'SODGE SARL', sector: 'SERVICES', url: '' },
+      { name: 'IT LANDS EXPORT', sector: 'IMPORT · EXPORT', url: '' },
+      { name: 'Noura Group', sector: 'FORMATION PROFESSIONNELLE', url: '' },
+      { name: 'Clinique Maimouna Touré', sector: 'SANTÉ', url: '' },
+      { name: 'Mona Immo', sector: 'IMMOBILIER', url: 'https://monaimmo.com' }
+    ]
   },
 
   objections: {
-    items: ['Pas de jargon.', "Pas d'usine à gaz.", "Pas d'engagement."],
+    items: ['Pas de jargon.', "Pas d'usine à gaz.", "Pas d'engagement inutile."],
     finale: 'Juste',
     pill: 'des résultats.'
   },
 
   contact: {
-    kicker: 'UN PROJET EN TÊTE ?',
+    kicker: 'PARLONS DE VOTRE PROJET.',
     email: 'contact@udelconsulting.com',
-    reassurance: 'RÉPONSE SOUS 24 H — PREMIER ÉCHANGE GRATUIT'
+    phone: '+221 77 166 21 13',
+    phoneHref: 'tel:+221771662113',
+    reassurance: 'RÉPONSE SOUS 24 H · PREMIER ÉCHANGE GRATUIT'
   },
 
   trail: [
@@ -104,7 +140,7 @@ window.SITE_CONTENT = {
 };
 
 /* ═══════════════════════════════════════════════════════════
-   INJECTION — NE PAS MODIFIER (remplit le DOM avant app.js)
+   INJECTION — remplit le DOM avant app.js
    ═══════════════════════════════════════════════════════════ */
 (() => {
   const C = window.SITE_CONTENT;
@@ -132,11 +168,11 @@ window.SITE_CONTENT = {
   if (g1) { g1.src = C.hook.image; g1.alt = C.hook.imageAlt; }
   $$('.floaters .fl img').forEach((img, i) => { if (C.hook.floaters[i]) img.src = C.hook.floaters[i]; });
 
-  // 2 · positionnement (un span par mot)
+  // 2 · positionnement
   const intro = $('#spotIntro');
   if (intro) intro.innerHTML = C.positioning.split(' ').map((w) => `<span>${w}</span>`).join(' ');
 
-  // 3 · démarche
+  // 3 · manifeste
   const fill = $('#fillText');
   if (fill) {
     fill.innerHTML = C.manifesto.text.replace(
@@ -145,7 +181,7 @@ window.SITE_CONTENT = {
     );
   }
 
-  // 4 · preuve : masonry (8 photos) ou bento (4 features big/tall/tall/big)
+  // 4 · axes d'intervention (bento)
   const head = $$('.coll-head > *');
   if (head.length === 4) {
     head[0].textContent = C.proof.kicker;
@@ -154,33 +190,29 @@ window.SITE_CONTENT = {
     head[3].textContent = C.proof.meta;
   }
   const grid = $('#collGrid');
-  if (grid && C.proof.layout === 'bento') {
+  if (grid) {
     grid.className = 'bento-grid';
     grid.innerHTML = C.proof.features.map((f) =>
       `<figure class="card${f.size ? ' b-' + f.size : ''}"><div class="card-img"><img src="${f.illu}" alt="${f.title}"></div><figcaption>${f.title}<span class="mono">${f.meta}</span></figcaption></figure>`
     ).join('');
-  } else if (grid) {
-    grid.className = 'coll-grid';
-    const SPEEDS = [-0.05, 0.06, -0.028, 0.085];
-    grid.innerHTML = SPEEDS.map((s, ci) =>
-      `<div class="col" data-pspeed="${s}">` +
-      C.proof.projects.slice(ci * 2, ci * 2 + 2).map((p) =>
-        `<figure class="card"><div class="card-img"><img src="${p.img}" alt="${p.title} — ${p.meta}"></div><figcaption>${p.title}<span class="mono">${p.meta}</span></figcaption></figure>`
-      ).join('') + '</div>'
-    ).join('');
   }
 
-  // 5 · devise (train de mots-clés)
+  // 5 · devise
   set('#mottoKicker', C.motto.kicker);
   const mtrack = $('#mottoTrack');
   if (mtrack) mtrack.innerHTML = C.motto.words.map((w) => `<span class="mw">${w.word}</span>`).join('');
 
-  // 6-7 · processus immersif (visuels posés un à un)
+  // 5b · publics cibles
+  const pg = $('#pubGrid');
+  if (pg) pg.innerHTML = C.publics.items.map((p) =>
+    `<article class="pub-card"><h3>${p.name}</h3><p>${p.desc}</p></article>`).join('');
+
+  // 6 · méthode (4 étapes)
   set('#nw1', C.universes.introA);
   set('#nw2', C.universes.introB);
   set('#nw3', C.universes.introC);
   const g2 = $('#grow2 img');
-  if (g2) g2.src = C.universes.image || (C.universes.items[0] || {}).img || g2.src;
+  if (g2) g2.src = C.universes.image || g2.src;
   const psteps = $('#psteps');
   if (psteps) {
     psteps.innerHTML = C.universes.items.map((u) =>
@@ -190,16 +222,26 @@ window.SITE_CONTENT = {
   const sCta = $('#stepsCtaLink');
   if (sCta) sCta.childNodes[0].textContent = C.universes.cta;
 
-  // 8 · preuve sociale — le chiffre qui frappe
-  set('#figKicker', C.testimonial.kicker || '');
-  const figM = String(C.testimonial.figure || '').trim().match(/^([^\d.,+-]*[+\u2212-]?)\s*(-?[\d.,]+)/);
+  // 6b · digitalisation et IA
+  const dg = $('#digGrid');
+  if (dg) dg.innerHTML = C.digital.items.map((d) =>
+    `<article class="dig-card"><span class="mono ash">${d.tag}</span><h3>${d.name}</h3><p>${d.desc}</p>${d.url ? `<a class="dig-link mono" href="${d.url}">DÉCOUVRIR →</a>` : ''}</article>`).join('');
+
+  // 7 · références — le chiffre qui frappe
+  set('#figKicker', C.references.kicker || '');
+  const figM = String(C.references.figure || '').trim().match(/^([^\d.,+-]*[+\u2212-]?)\s*(-?[\d.,]+)/);
   set('#figPre', figM ? figM[1] : '');
   set('#figVal', figM ? figM[2] : '');
-  set('#figUnit', C.testimonial.unit || '');
-  set('#quoteText', C.testimonial.quote);
-  set('#quoteAuthor', C.testimonial.author);
+  set('#figUnit', C.references.unit || '');
+  set('#quoteText', C.references.text);
+  set('#quoteAuthor', C.references.author);
 
-  // 9 · objections
+  // 7b · mur des clients
+  const lw = $('#logoWall');
+  if (lw) lw.innerHTML = C.references.clients.map((c) =>
+    `<div class="logo-chip"><span class="sec">${c.sector}</span><span class="nm">${c.name}</span>${c.url ? `<a href="${c.url}" target="_blank" rel="noopener">${c.url.replace(/^https?:\/\//, '').replace(/\/$/, '')} ↗</a>` : ''}</div>`).join('');
+
+  // 8 · objections
   C.objections.items.forEach((t, i) => set('#fs' + (i + 1), t));
   const fs4 = $('#fs4');
   if (fs4) {
@@ -207,10 +249,12 @@ window.SITE_CONTENT = {
   }
   $$('#trail img').forEach((img, i) => { img.src = C.trail[i % C.trail.length]; });
 
-  // 10 · conversion
+  // 9 · contact
   set('.footer-kicker', C.contact.kicker);
   const mail = $('.footer-mail');
   if (mail) { mail.href = 'mailto:' + C.contact.email; mail.querySelector('.footer-mail-text').textContent = C.contact.email; }
+  const ph = $('.footer-phone');
+  if (ph) { ph.href = C.contact.phoneHref; ph.textContent = C.contact.phone; }
   set('.footer-reassurance', C.contact.reassurance);
   const fname = $('#footerName');
   if (fname) { fname.textContent = C.brand.name; fname.setAttribute('aria-label', C.brand.name); }

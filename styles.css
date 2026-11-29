@@ -888,3 +888,42 @@ body.static .footer-name .chi { transform: none; }
 .dock-wordmark { display: inline-flex; align-items: center; gap: 10px; }
 .loader-logo { width: 76px; height: 76px; border-radius: 50%; display: block; margin: 0 auto 18px; }
 
+
+
+/* ═══════════════════════════════════════════════════════════
+   SECTIONS SIMPLES — publics cibles, digitalisation, références
+   (charte UDEL : fond vert profond, encadrés vert forêt, or antique)
+   ═══════════════════════════════════════════════════════════ */
+.plain { background: var(--bone); color: var(--ink); padding: clamp(84px,12vw,150px) clamp(20px,6vw,90px); }
+.plain-head { max-width: 1100px; margin: 0 auto clamp(38px,5vw,64px); }
+.plain-title { font-family: var(--geo); font-weight: 500; font-size: clamp(30px,4.4vw,60px); line-height: 1.06; letter-spacing: -.01em; margin: .32em 0 .36em; }
+.plain-sub { max-width: 62ch; font-size: clamp(15px,1.5vw,19px); color: var(--ash); line-height: 1.6; margin: 0; }
+
+.pub-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+.pub-card { border: 1px solid rgba(184,154,78,.35); border-radius: 16px; padding: 28px 26px; background: var(--white); }
+.pub-card h3 { font-family: var(--geo); font-weight: 500; font-size: clamp(19px,2vw,25px); margin: 0 0 .42em; }
+.pub-card p { color: var(--ash); font-size: 15px; line-height: 1.58; margin: 0; }
+
+.dig-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+.dig-card { border: 1px solid rgba(244,240,230,.16); border-radius: 16px; padding: 30px 26px; background: var(--white); display: flex; flex-direction: column; gap: .5em; }
+.dig-card h3 { font-family: var(--geo); font-weight: 500; font-size: clamp(21px,2.2vw,28px); margin: 0; }
+.dig-card p { color: var(--ash); font-size: 15px; line-height: 1.6; margin: 0; flex: 1; }
+.dig-link { color: var(--lime); text-decoration: none; letter-spacing: .14em; font-size: 11px; margin-top: .7em; }
+.dig-cta { text-align: center; margin: 46px auto 0; }
+.btn-gold { display: inline-block; background: var(--lime); color: var(--lime-ink); font-family: var(--mono); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: 13px; padding: 17px 34px; border-radius: 999px; text-decoration: none; transition: transform .3s ease; }
+.btn-gold:hover { transform: translateY(-2px); }
+
+.logo-wall { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; }
+.logo-chip { display: flex; flex-direction: column; gap: .35em; border: 1px solid rgba(244,240,230,.16); border-radius: 14px; padding: 24px 22px; background: var(--white); min-height: 132px; }
+.logo-chip .nm { font-family: var(--geo); font-weight: 500; font-size: clamp(17px,1.7vw,22px); line-height: 1.15; }
+.logo-chip .sec { font-family: var(--mono); text-transform: uppercase; letter-spacing: .14em; font-size: 10px; color: var(--ash); }
+.logo-chip a { margin-top: auto; color: var(--lime); font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; }
+
+.footer-contact { margin: .7em 0 .2em; display: flex; gap: 14px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.footer-phone, .footer-li { text-decoration: none; font-family: var(--mono); font-size: clamp(14px,1.6vw,18px); letter-spacing: .06em; }
+.footer-phone { color: var(--lime); font-weight: 700; }
+.footer-li { color: var(--ink); }
+.footer-sep { color: var(--ash); }
+
+@media (max-width: 960px) { .pub-grid, .dig-grid, .logo-wall { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .pub-grid, .dig-grid, .logo-wall { grid-template-columns: 1fr; } }
