@@ -916,6 +916,8 @@ body.static .footer-name .chi { transform: none; }
 .logo-wall { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; }
 .logo-chip { display: flex; flex-direction: column; gap: .35em; border: 1px solid rgba(244,240,230,.16); border-radius: 14px; padding: 24px 22px; background: var(--white); min-height: 132px; }
 .logo-chip .nm { font-family: var(--geo); font-weight: 500; font-size: clamp(17px,1.7vw,22px); line-height: 1.15; }
+.logo-chip .cl-wrap { height: 62px; display: flex; align-items: center; margin-bottom: .35em; }
+.logo-chip .cl { max-height: 62px; max-width: 100%; width: auto; object-fit: contain; }
 .logo-chip .sec { font-family: var(--mono); text-transform: uppercase; letter-spacing: .14em; font-size: 10px; color: var(--ash); }
 .logo-chip a { margin-top: auto; color: var(--lime); font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; }
 

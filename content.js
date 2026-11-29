@@ -105,14 +105,14 @@ window.SITE_CONTENT = {
     text: "Plus de 30 organisations accompagnées dans des secteurs variés : santé, professions réglementaires, cinéma et audiovisuel, commerce, formation professionnelle et start-up.",
     author: 'UDEL CONSULTING · DAKAR',
     clients: [
-      { name: 'Sama Chef', sector: 'COMMERCE · AGROALIMENTAIRE', url: 'https://samachef.com' },
-      { name: 'Tangerine Production', sector: 'CINÉMA & AUDIOVISUEL', url: 'https://tangerine-prod.com' },
-      { name: 'Plumes du Monde', sector: 'ÉDUCATION', url: 'https://plumesdumonde.com' },
-      { name: 'SODGE SARL', sector: 'SERVICES', url: '' },
-      { name: 'IT LANDS EXPORT', sector: 'IMPORT · EXPORT', url: '' },
-      { name: 'Noura Group', sector: 'FORMATION PROFESSIONNELLE', url: '' },
-      { name: 'Clinique Maimouna Touré', sector: 'SANTÉ', url: '' },
-      { name: 'Mona Immo', sector: 'IMMOBILIER', url: 'https://monaimmo.com' }
+      { name: 'Sama Chef', sector: 'COMMERCE · AGROALIMENTAIRE', url: 'https://samachef.com', logo: 'images/clients/samachef.png' },
+      { name: 'Tangerine Production', sector: 'CINÉMA & AUDIOVISUEL', url: 'https://tangerine-prod.com', logo: '' },
+      { name: 'Plumes du Monde', sector: 'ÉDUCATION', url: 'https://plumesdumonde.com', logo: 'images/clients/plumes.svg' },
+      { name: 'SODGE SARL', sector: 'SERVICES', url: '', logo: '' },
+      { name: 'IT LANDS EXPORT', sector: 'IMPORT · EXPORT', url: '', logo: '' },
+      { name: 'Noura Group', sector: 'FORMATION PROFESSIONNELLE', url: '', logo: '' },
+      { name: 'Clinique Maimouna Touré', sector: 'SANTÉ', url: '', logo: '' },
+      { name: 'Mona Immo', sector: 'IMMOBILIER', url: 'https://monaimmo.com', logo: 'images/clients/monaimmo.png' }
     ]
   },
 
@@ -239,7 +239,7 @@ window.SITE_CONTENT = {
   // 7b · mur des clients
   const lw = $('#logoWall');
   if (lw) lw.innerHTML = C.references.clients.map((c) =>
-    `<div class="logo-chip"><span class="sec">${c.sector}</span><span class="nm">${c.name}</span>${c.url ? `<a href="${c.url}" target="_blank" rel="noopener">${c.url.replace(/^https?:\/\//, '').replace(/\/$/, '')} ↗</a>` : ''}</div>`).join('');
+    `<div class="logo-chip">${c.logo ? `<div class="cl-wrap"><img class="cl" src="${c.logo}" alt="${c.name}"></div>` : `<span class="nm">${c.name}</span>`}<span class="sec">${c.sector}</span>${c.url ? `<a href="${c.url}" target="_blank" rel="noopener">${c.url.replace(/^https?:\/\//, '').replace(/\/$/, '')} ↗</a>` : ''}</div>`).join('');
 
   // 8 · objections
   C.objections.items.forEach((t, i) => set('#fs' + (i + 1), t));
