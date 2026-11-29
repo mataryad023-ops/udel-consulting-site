@@ -108,12 +108,12 @@ window.SITE_CONTENT = {
       { name: 'Sama Chef', sector: 'COMMERCE · FORMATION PROFESSIONNELLE', url: 'https://samachef.com', logo: 'images/clients/samachef.png' },
       { name: 'Tangerine Production', sector: 'CINÉMA & AUDIOVISUEL', url: 'https://tangerine-prod.com', logo: '' },
       { name: 'Plumes du Monde', sector: 'ÉDUCATION', url: 'https://plumesdumonde.com', logo: 'images/clients/plumes.svg' },
-      { name: 'SODGE SARL', sector: 'BTP · IMMOBILIER', url: '', logo: '' },
+      { name: 'SODGE SARL', sector: 'BTP · IMMOBILIER', url: 'http://sod.sn', logo: '' },
       { name: 'IT LANDS EXPORT', sector: 'SERVICES INFORMATIQUES', url: '', logo: '' },
       { name: 'Noura Group', sector: 'COMMERCE', url: '', logo: '' },
       { name: 'Clinique Maimouna Touré', sector: 'SANTÉ', url: '', logo: '' },
       { name: 'Mona Immo', sector: 'IMMOBILIER', url: 'https://monaimmo.com', logo: 'images/clients/monaimmo.png' },
-      { name: 'Surfrider Foundation Sénégal', sector: 'ASSOCIATION · LITTORAL (NON LUCRATIF)', url: '', logo: '' }
+      { name: 'Surfrider Foundation Sénégal', sector: 'ASSOCIATION · LITTORAL (NON LUCRATIF)', url: 'https://surfrider.sn', logo: '' }
     ]
   },
 

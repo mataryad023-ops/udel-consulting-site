@@ -936,3 +936,17 @@ body.static .footer-name .chi { transform: none; }
 .bento-grid .card figcaption .mono { font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; margin-top: 8px; }
 .bento-grid .b-big figcaption { font-size: clamp(24px, 2.5vw, 40px); }
 @media (max-width: 900px) { .bento-grid .card figcaption { font-size: clamp(19px,3.4vw,26px);} .bento-grid .b-big figcaption { font-size: clamp(21px,4vw,30px);} }
+
+/* ── Robustesse tactile : pas de zoom double-tap, pas d'effet rebond ── */
+html { touch-action: manipulation; }
+body { overscroll-behavior-y: none; }
+a, button { touch-action: manipulation; }
+
+/* ── Mobile étroit : l'e-mail et le grand mot-symbole ne doivent jamais
+   déborder horizontalement (source de sauts au doigt) ── */
+@media (max-width: 560px) {
+  .footer-mail { font-size: clamp(16px, 5.2vw, 26px); }
+  .footer-mail-text { overflow-wrap: anywhere; }
+  .footer-name { font-size: clamp(28px, 8.6vw, 60px); white-space: nowrap; }
+  .final-text { font-size: clamp(24px, 8vw, 34px); }
+}

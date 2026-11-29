@@ -22,6 +22,11 @@
      traînée souris, qui n'a pas de sens sans curseur. */
   const staticMode = reduced;
 
+  /* Sur écran tactile, le défilement suit le doigt immédiatement (pas de
+     retard de lissage) : le lerp, invisible à la molette, se ressent au doigt
+     comme un à-coup, surtout après un tap. Les scènes restent animées. */
+  const touchScroll = !staticMode && matchMedia('(pointer: coarse)').matches;
+
   const lerp = (a, b, t) => a + (b - a) * t;
   const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
   const mix = (a, b, t) => a + (b - a) * t;
@@ -573,7 +578,7 @@
   function frame() {
     if (!paused) {
       target = scrollY;
-      current = staticMode ? target : lerp(current, target, 0.085);
+      current = (staticMode || touchScroll) ? target : lerp(current, target, 0.085);
       if (Math.abs(current - target) < 0.05) current = target;
       mx = lerp(mx, mxT, 0.06);
       my = lerp(my, myT, 0.06);
