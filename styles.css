@@ -888,12 +888,3 @@ body.static .footer-name .chi { transform: none; }
 .dock-wordmark { display: inline-flex; align-items: center; gap: 10px; }
 .loader-logo { width: 76px; height: 76px; border-radius: 50%; display: block; margin: 0 auto 18px; }
 
-/* ═══════════ NOS LOCAUX ═══════════ */
-.locaux { padding-bottom: 14vh; }
-.locaux-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(14px, 2vw, 30px); }
-.locaux-grid .card-img img { height: 100%; object-fit: cover; }
-.locaux-addr { text-align: center; margin-top: 8vh; line-height: 2.1; }
-.footer-address { margin-top: 10px; }
-@media (max-width: 900px) {
-  .locaux-grid { grid-template-columns: 1fr; }
-}
