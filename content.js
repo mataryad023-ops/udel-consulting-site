@@ -25,7 +25,7 @@ window.SITE_CONTENT = {
     line1: 'Structurer, sécuriser,',
     line2a: 'faire grandir',
     line2b: 'votre organisation.',
-    image: 'images/hero.jpg',
+    image: 'images/hero.jpg?v=2',
     imageAlt: "Une équipe au travail dans un bureau, Dakar",
     floaters: [
       'images/fl-01.jpg', 'images/fl-02.jpg', 'images/fl-03.jpg', 'images/fl-04.jpg',
@@ -69,7 +69,7 @@ window.SITE_CONTENT = {
     introB: 'méthode,',
     introC: 'en 4 temps.',
     cta: 'Échanger →',
-    image: 'images/process.jpg',
+    image: 'images/process.jpg?v=2',
     items: [
       { name: 'Diagnostic', meta: 'AUDIT · 01', desc: 'Nous cartographions votre organisation, vos obligations et vos priorités.' },
       { name: 'Structuration', meta: 'ORGANISATION · 02', desc: 'Nous posons les procédures, les outils et les bases comptables et fiscales.' },
