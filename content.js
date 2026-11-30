@@ -25,7 +25,7 @@ window.SITE_CONTENT = {
     line1: 'Structurer, sécuriser,',
     line2a: 'faire grandir',
     line2b: 'votre organisation.',
-    image: 'images/hero.jpg?v=2',
+    image: 'images/hero.jpg?v=3',
     imageAlt: "Une équipe au travail dans un bureau, Dakar",
     floaters: [
       'images/fl-01.jpg', 'images/fl-02.jpg', 'images/fl-03.jpg', 'images/fl-04.jpg',
