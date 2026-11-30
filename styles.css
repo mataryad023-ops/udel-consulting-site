@@ -205,7 +205,7 @@ body.is-ready .fl img { transform: scale(1); }
   text-align: center;
   color: #ffffff;
   font-size: var(--t-heading); letter-spacing: -0.02em;
-  white-space: nowrap;
+  white-space: normal;
 }
 .spot-intro span { display: inline-block; will-change: opacity, transform; opacity: 0; }
 /* ═══════════ S2 · MANIFESTE ═══════════ */
@@ -519,7 +519,7 @@ body.is-ready .fl img { transform: scale(1); }
 .footer-reassurance { margin-top: 18px; }
 .footer-name {
   margin-top: 6vh;
-  font-size: clamp(60px, 12vw, 240px);
+  font-size: clamp(46px, 9.4vw, 200px);
   letter-spacing: -0.02em; line-height: 1.05;
   white-space: nowrap;
 }
